@@ -1,1 +1,2 @@
-retkes c
+teszt 1
+teszt2
